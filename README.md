@@ -77,7 +77,7 @@ The score for every stock is produced by a panel of independent analysis agents,
                          └─────────────────────────────┘
 ```
 
-**Plus a layer of Claude research agents** (in [`.claude/skills/`](.claude/skills/)) that enrich the macro view — `market-news-analyst`, `scenario-analyzer`, `market-environment-analysis`, `earnings-calendar`, and `economic-calendar-fetcher`.
+**Plus a layer of Claude research agents** (in [`.claude/skills/`](.claude/skills/)) that enrich the macro view — `market-news-analyst`, `scenario-analyzer`, `market-environment-analysis`, `earnings-calendar`, `economic-calendar-fetcher`, and `crowd-attention`.
 
 > 🔒 The proprietary signal engine — the **30 alpha factors, the scorer, and the position-sizing strategy** — lives in a private `core/` package that is **not** included in this repository. Everything else (the harness, analyzers, backtester, executor) is open.
 
